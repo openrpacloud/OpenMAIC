@@ -49,8 +49,8 @@ function buildInputSummary(input: GenerateClassroomInput): ClassroomGenerationJo
     requirementPreview:
       input.requirement.length > 200 ? `${input.requirement.slice(0, 197)}...` : input.requirement,
     hasPdf: !!input.pdfContent,
-    pdfTextLength: input.pdfContent?.text.length || 0,
-    pdfImageCount: input.pdfContent?.images.length || 0,
+    pdfTextLength: input.pdfContent?.text?.length ?? 0,
+    pdfImageCount: input.pdfContent?.images?.length ?? 0,
   };
 }
 
